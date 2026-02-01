@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Valentine Surprise</title>
+<style>
+body{
+background:#ffdde1;
+font-family:Arial;
+text-align:center;
+padding:30px;
+}
+.gift{
+background:white;
+margin:15px;
+padding:15px;
+border-radius:15px;
+font-size:22px;
+cursor:pointer;
+}
+#letter{
+display:none;
+margin-top:30px;
+font-size:24px;
+color:#c70039;
+}
+</style>
+</head>
+<body>
+
+<h1>Choose a Gift for Shanvi 🎁</h1>
+
+<div class="gift" onclick="show()">🌹 Rose</div>
+<div class="gift" onclick="show()">🍫 Chocolate</div>
+<div class="gift" onclick="show()">🧸 Teddy</div>
+<div class="gift" onclick="show()">💍 Ring</div>
+
+<div id="letter">
+💖 Shanvi 💖<br><br>
+Tum meri life ka sabse beautiful gift ho.<br>
+Har din tumhare saath Valentine jaisa lagta hai.<br>
+I love you forever ❤️
+</div>
+
+<script>
+function show(){
+document.getElementById("letter").style.display="block";
+}
+</script>
+
+</body>
+  </html>
